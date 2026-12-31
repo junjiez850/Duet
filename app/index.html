@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-__HASH__'; img-src data:; form-action 'none'; base-uri 'none'; object-src 'none';">
+<title>双声 · Duet 2.3</title>
+<style>__STYLE__</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+<defs>
+__ICONS__
+<symbol id="duet" viewBox="0 0 40 40">
+<path fill="#7774FF" d="M2 22C2 15 8.8 4 19 4c6 0 9.8 4.1 9.8 9.5 0 3-1.3 5.7-3.2 8l-4.9 5.7c-3.4 4-9.8 6-14.6 6.3l2.3-4.7C4.5 27.8 2 25.7 2 22Z"/>
+<path fill="#4537CD" d="M38 18c0 7-6.8 18-17 18-6 0-9.8-4.1-9.8-9.5 0-3 1.3-5.7 3.2-8l4.9-5.7c3.4-4 9.8-6 14.6-6.3l-2.3 4.7c3.9 1 6.4 3.1 6.4 6.8Z"/>
+<path fill="#FBFBFF" d="M12 30c-2-3 .2-8.7 2.7-11.6l4.7-5.6c2-2.3 5.1-4 8.5-5 2.8 4.8.1 10.9-2.3 13.7l-4.9 5.7c-1.7 2-4.5 3.6-7 4.5Z"/>
+<path fill="#6559F3" d="M15 27c.4-2.4 1.4-4.3 3.1-6.4l3.6-4.3c1-1.2 2.1-2.2 3.4-2.8-.1 2-1.1 4.1-2.6 6l-4.2 5.1c-1 1.2-2 2-3.3 2.4Z"/>
+</symbol>
+<symbol id="agent-a" viewBox="0 0 32 32">
+<g stroke="currentColor" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 7 5 16l9 9M18 7l9 9-9 9"/><path d="M12.5 16h7"/></g></symbol>
+<symbol id="agent-b" viewBox="0 0 32 32"><path fill="currentColor" d="M16 4.4C8.5 4.4 3 9 3 15.6c0 4.3 2 7.5 5.6 9.5l-.9 3.7 6.5-2.4c.6.1 1.2.1 1.8.1 7.6 0 13-4.4 13-11S23.5 4.4 16 4.4Z"/><g fill="#6374F0"><rect x="10.5" y="12" width="3.6" height="6.5" rx="1.8"/><rect x="17.9" y="12" width="3.6" height="6.5" rx="1.8"/></g></symbol>
+</defs></svg>
+<div id="desk">
+ <button type="button" id="shade" data-do="panel" aria-label="关闭侧栏"></button>
+ <aside id="rail">
+  <div class="brand"><svg width="36" height="36"><use href="#duet"/></svg>双声<span>Duet</span><div class="flex"></div><button type="button" class="iconbtn" data-do="panel" title="收起侧栏" aria-label="收起侧栏"><svg class="ic"><use href="#i-panel-left-close"/></svg></button></div>
+  <button type="button" id="new" data-do="new"><svg class="ic"><use href="#i-square-pen"/></svg>新建讨论<span>Ctrl N</span></button>
+  <div class="railcap">最近讨论<button class="iconbtn" data-do="search" title="搜索历史" aria-label="搜索历史"><svg class="ic"><use href="#i-search"/></svg></button></div>
+  <div id="find" hidden><input maxlength="80" id="filter" placeholder="搜索标题或需求" aria-label="搜索标题或需求"></div>
+  <section id="history"></section>
+  <div id="connections"></div>
+  <button type="button" class="footer" data-do="guide"><svg class="ic"><use href="#i-circle-question-mark"/></svg>使用帮助<span>v2.3</span></button>
+ </aside>
+ <main>
+  <header id="header"></header>
+  <div id="page"></div>
+ </main>
+</div>
+<div id="dropMask" hidden></div>
+<dialog id="modal"></dialog>
+<div id="toasts" role="status" aria-live="polite"></div>
+<script>__CODE__</script>
+</body>
+</html>

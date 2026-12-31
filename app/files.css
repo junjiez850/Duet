@@ -1,0 +1,104 @@
+/* Local reference material */
+.importMain.btn{color:#53596c;font-size:13px;padding:0 10px 0 6px;height:35px;gap:6px;margin-right:6px}
+.importMain:hover,.docCounter:hover,.docTotal:hover{background:var(--soft);color:var(--brand)}
+.importMain .ic{color:#645cce}
+.hasDocs #topic{height:clamp(74px,10vh,117px)}
+.docTop,.docTotal,.docChips,.chipBody,.docChip,.docMark,.previewHead,.docRow,.previewTools,.docCounter,.issue{display:flex;align-items:center}
+.docTop{margin-bottom:7px;gap:6px}
+.docTotal{border-radius:8px;color:var(--sub);gap:6px;padding:4px 5px}
+.docTop,.docCounter,.previewTools,.docTotal{font-size:12px}
+.clipFlag,.fileWarning{color:#965515;background:#fff6e8;border-radius:7px;padding:2px 6px}
+.docChips{overflow:auto;gap:8px;flex-wrap:wrap;max-height:116px;padding:1px 2px 3px;scrollbar-width:thin}
+.docChip{background:#f8f9fd;border:1px solid #e5e6ef;border-radius:11px;padding:4px;gap:1px;max-width:100%}
+.docChip.disabled{opacity:.58}
+.docChip:hover{border-color:#b6b4eb}
+.chipBody{padding:2px 5px;text-align:left;gap:9px;max-width:180px;min-width:0;flex:1}
+.docMark{width:31px;height:34px;flex:none;border-radius:8px;background:#e8e6ff;color:#6552dc;justify-content:center}
+.docMark.word{background:#e4edff;color:#346bd7}
+.docMark.pdf{background:#ffe8e5;color:#d84b40}
+.docMark.photo{background:#e6eeff;color:#516fca}
+.docMark.sheet{background:#e1f5ed;color:#11856b}
+.docMark.slides{background:#ffecdf;color:#cc601d}
+.docCap{display:flex;flex-direction:column;min-width:0;gap:2px;line-height:1.5}
+.docCap b,.docCap small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.docCap b{font-size:13px;font-weight:600}
+.docCap small{font-size:11px;color:#787b8d}
+.docChip .iconbtn{width:24px;height:25px}
+.docTip{font-size:12px;color:#737687;text-align:left;margin:4px 4px 10px}
+.docChips.inChat{margin-top:10px}
+.inChat .docChip{background:white}
+.docCounter{padding:4px 7px;color:#524ab6;background:#f2f2ff;gap:4px;border-radius:7px;white-space:nowrap}
+.interject>.iconbtn{margin-bottom:1px}
+.library{display:grid;grid-template-columns:205px minmax(0,1fr);gap:20px}
+.libraryLeft{background:#f7f7fb;border-radius:14px;padding:12px;min-width:0}
+.libraryLeft strong{font-size:12px;display:block;margin:0 4px 12px;color:var(--sub)}
+.docList{display:flex;flex-direction:column;gap:5px;overflow:auto;max-height:320px}
+.docRow{text-align:left;gap:7px;padding:8px;border-radius:10px;border:1px solid transparent}
+.docRow:hover{background:#eeeff8}.docRow.active{background:white;border-color:#d6d2fc}
+.libraryLeft .addAi{margin-top:12px;width:100%;height:35px}
+.filePreview{min-width:0}
+.dialogFiles{color:var(--sub)}
+dialog.fileDialog{width:838px}
+.previewHead{gap:10px;margin-bottom:10px;overflow:hidden}
+.previewHead .docCap{flex:1}
+.previewHead .docCap b{font-size:15px}
+.previewHead .iconbtn:hover{color:#d24840}
+.fileWarning,.issue{font-size:13px;padding:9px 12px;line-height:1.56;margin-bottom:10px;overflow-wrap:anywhere}
+.issue{gap:9px;background:#faf3ef;border-radius:9px;align-items:baseline}
+.issue svg{color:#c56b43}
+.previewTools{gap:12px;color:var(--sub);justify-content:space-between;min-height:28px}
+.previewTools .fine{margin-top:0}
+#extracted,.measureExcerpt{border-radius:11px;font:14px/1.85 Inter,Consolas,"Microsoft YaHei UI",sans-serif;white-space:pre-wrap;overflow-wrap:break-word;padding:12px 14px;tab-size:4;word-break:break-word}
+#extracted{margin:4px 0 7px;height:clamp(185px,39vh,400px);background:#fcfcfe}
+.measureExcerpt{position:fixed;visibility:hidden;height:auto;top:0;left:-50000px}
+#extracted::selection{background:#d6d4ff;color:#1b1261}
+.docPrivacy{font-size:12px;line-height:1.7;margin-top:15px}
+.importStatus{display:grid;justify-items:center;text-align:center;gap:9px;padding:10px}
+.importStatus p{font-size:13px}.importStatus b{overflow-wrap:anywhere;max-width:100%;color:#4e45c3}
+.importStatus .ic{color:#5b50de}
+#dropMask{position:fixed;inset:10px;z-index:1000;display:grid;place-items:center;background:#f5f6ffed;backdrop-filter:blur(7px);border:2px dashed #7d72e7;border-radius:20px;pointer-events:none}
+#dropMask>div{display:grid;justify-items:center;gap:9px;padding:20px;text-align:center;color:#5446d8}
+#dropMask b{font-size:21px}#dropMask small{font-size:13px;color:#737589}
+@media(max-width:785px){
+ .library{grid-template-columns:161px minmax(0,1fr);gap:13px}
+ .libraryLeft{padding:8px}.docRow{padding:5px}
+ .previewTools{gap:5px;flex-wrap:wrap}
+ #count{display:none}
+}
+@media(max-width:675px){
+ .library{display:block}
+ .libraryLeft{display:flex;align-items:center;margin-bottom:12px;gap:8px}
+ .libraryLeft strong{display:none}
+ .libraryLeft .addAi{width:auto;margin:0}
+ .docList{flex-direction:row;flex:1}
+ .docRow{max-width:150px;flex:none}
+ #extracted{height:clamp(162px,32vh,255px)}
+ .docPrivacy{margin-top:7px}
+ .docCounter+.mode{display:none}
+ .topline .talkWidth:has(.docCounter){gap:4px}
+ .docCounter{font-size:11px;padding:4px}
+ .chipBody{max-width:135px}
+ .importMain.btn{padding:0 5px;margin-right:1px}
+ .docTop{gap:4px;flex-wrap:wrap}
+ .interject{gap:3px}
+}
+@media(max-width:546px){
+ .importMain.btn{font-size:12px;gap:3px}
+ .importMain.btn .ic{width:15px}
+ .startBtn{padding-inline:10px;gap:3px}
+ .composeActions{gap:3px}
+ .btn.tune{padding-inline:4px}
+ .docTotal{padding-inline:0}
+ .docChip{padding:3px}.chipBody{padding:2px 3px}
+}
+@media(max-width:473px){
+ .startBtn .ic,.btn.tune .ic,.docTop .text svg{display:none}
+ .importMain.btn{font-size:12px}
+ .composeActions .steps input{max-width:31px!important;min-width:31px!important}
+ .composeActions .steps button{width:18px}
+ .docTop,.docTotal{font-size:11px}.docTop .text{height:25px}
+ .docCounter .ic{display:none}.docTip{font-size:11px}
+ .membersBtn{gap:2px}
+ .chipBody{max-width:123px}
+}
+@media(max-width:401px){.importMain.btn span{display:none}}
