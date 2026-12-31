@@ -1,0 +1,25 @@
+# Build output and downloaded dependencies
+/build/
+/deps/
+*.exe
+*.dll
+*.zip
+*.pdb
+node_modules/
+__pycache__/
+*.pyc
+
+# Local model configuration, conversation history and credentials
+.env
+.env.*
+*.bin
+*.key
+*.pem
+*.pfx
+*.p12
+*.log
+*.user
+.vs/
+.idea/
+.DS_Store
+Thumbs.db
